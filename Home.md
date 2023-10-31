@@ -10,3 +10,5 @@ Welcome to the Python-Game-Project wiki!
 
 3. Next, I will simplify the game structure by adding game functions. I will also implement the ability to pilot the ship so that the player can move the ship left and right using the left and right arrow keys.
 
+4.  Next, I will add the ship factor and limit the ship's movement range to ensure it cannot go beyond the boundaries of the screen.
+
