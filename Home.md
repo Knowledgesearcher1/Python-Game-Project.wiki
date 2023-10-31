@@ -8,3 +8,5 @@ Welcome to the Python-Game-Project wiki!
 
 2. Next I will add a ship to the game and create a ship class to manage all the features of the ship.
 
+3. Next, I will simplify the game structure by adding game functions. I will also implement the ability to pilot the ship so that the player can move the ship left and right using the left and right arrow keys.
+
