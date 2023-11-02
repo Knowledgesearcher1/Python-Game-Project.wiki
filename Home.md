@@ -12,3 +12,5 @@ Welcome to the Python-Game-Project wiki!
 
 4.  Next, I will add the ship factor and limit the ship's movement range to ensure it cannot go beyond the boundaries of the screen.
 
+5. Next, I will be adding the ability to fire bullets from the ship when the spacebar is pressed
+
